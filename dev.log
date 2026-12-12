@@ -1,0 +1,18 @@
+
+> maison-heure@0.1.0 dev
+> next dev -p 2000
+
+▲ Next.js 16.4.6 (Turbopack)
+- Local:         http://localhost:2000
+- Network:       http://192.168.1.29:2000
+✓ Ready in 230ms
+✓ Running next.config.ts took 22ms
+
+ GET / 200 in 319ms (next.js: 127ms, application-code: 193ms)
+ GET /scent-finder/ 200 in 46ms (next.js: 18ms, application-code: 28ms)
+ GET /shop/ 200 in 17ms (next.js: 5ms, application-code: 12ms)
+ GET / 200 in 36ms (next.js: 2.0ms, application-code: 34ms)
+ GET / 200 in 241ms (next.js: 27ms, application-code: 214ms)
+ GET / 200 in 67ms (next.js: 3ms, application-code: 64ms)
+ GET / 200 in 108ms (next.js: 8ms, application-code: 100ms)
+[?25h
